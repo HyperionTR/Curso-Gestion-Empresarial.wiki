@@ -4,5 +4,6 @@
   "newFileLocation": "current",
   "attachmentFolderPath": "./Archivos adjuntos",
   "alwaysUpdateLinks": true,
-  "useMarkdownLinks": false
+  "useMarkdownLinks": true,
+  "newLinkFormat": "relative"
 }
