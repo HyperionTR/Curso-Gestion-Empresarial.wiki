@@ -1,3 +1,5 @@
 **/workspace*
 index
 .obsidian/workspace*
+.obsidian/plugins
+.obsidian/community-plugins.json
