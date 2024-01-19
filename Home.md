@@ -2,7 +2,7 @@
 ## 1.1 Las organizaciones
 - [[1.1.0 Las organizaciones]]
 - [[1.1.1 Clasificación de las organizaciones]]
-- [[1.1.2 Constitución legal]]
+- [[Unidad 1 – Aspectos básicos de la gestión empresarial/1.1 Las organizaciones/1.1.2 Constitución legal]]
 ## 1.2 Administración
 - [[1.2.0 Administración]]
 - [[1.2.1 Objetivo de la administración]]
