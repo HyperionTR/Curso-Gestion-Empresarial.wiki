@@ -2,5 +2,6 @@
   "defaultViewMode": "preview",
   "promptDelete": false,
   "newFileLocation": "current",
-  "attachmentFolderPath": "./Archivos adjuntos"
+  "attachmentFolderPath": "./Archivos adjuntos",
+  "alwaysUpdateLinks": true
 }
