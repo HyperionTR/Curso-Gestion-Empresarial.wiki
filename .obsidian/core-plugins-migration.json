@@ -16,15 +16,15 @@
   "slash-command": false,
   "editor-status": true,
   "bookmarks": true,
-  "markdown-importer": true,
+  "markdown-importer": false,
   "zk-prefixer": false,
   "random-note": false,
   "outline": true,
   "word-count": true,
-  "slides": false,
+  "slides": true,
   "audio-recorder": true,
   "workspaces": false,
   "file-recovery": true,
-  "publish": true,
+  "publish": false,
   "sync": false
 }

@@ -1,0 +1,29 @@
+{
+  "ignoredWordsCaseSensisitve": [
+    "image",
+    "the",
+    "always",
+    "some",
+    "algunos",
+    "imágen",
+    "imagen",
+    "el",
+    "siempre",
+    "cuando",
+    "el",
+    "es",
+    "para",
+    "cuándo",
+    "cuando",
+    "cómo",
+    "como"
+  ],
+  "suggestInSameFile": false,
+  "ignoreSuggestionsWhichStartWithLowercaseLetter": false,
+  "ignoreOccurrencesWhichStartWithLowercaseLetter": false,
+  "minimumSuggestionWordLength": 3,
+  "useLogging": false,
+  "useAutoRefresh": true,
+  "autoRefreshDelayMs": 2600,
+  "ignoreVaultFolders": []
+}
